@@ -932,7 +932,7 @@
         "options": [],
         "query": "label_values({container=\"$container\"}, pod)",
         "refresh": 2,
-        "regex": "",
+        "regex": "$container.*",
         "skipUrlSync": false,
         "sort": 0,
         "tagValuesQuery": "",
