@@ -25,6 +25,16 @@ patches:
   target:
     kind: Certificate
     name: git-operator-git-webserver
+- patch: |-
+    - op: replace
+      path: /spec/template/spec/containers/1/resources/limits/memory
+      value: 256Mi
+    - op: replace
+      path: /spec/template/spec/containers/1/resources/requests/memory
+      value: 128Mi
+  target:
+    kind: Deployment
+    name: git-operator-controller-manager
 images:
   - name: docker.io/mesosphere/kubectl
     newTag: v1.35.2-alpine
