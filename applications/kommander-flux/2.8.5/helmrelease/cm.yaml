@@ -32,6 +32,8 @@ data:
       podSecurityContext:
         fsGroup: 1337
     kustomizeController:
+      image: ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluxcd/kustomize-controller
+      tag: v1.8.3-d2iq.0
       resources:
         limits:
           cpu: 2500m

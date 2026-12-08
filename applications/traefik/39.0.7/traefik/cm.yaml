@@ -12,8 +12,9 @@ data:
       sendAnonymousUsage: false
 
     image:
-      repository: traefik
-      tag: v3.6.12
+      registry: ghcr.io
+      repository: nutanix-cloud-native/dkp-container-images/docker.io/library/traefik:v3.6.12-d2iq.0
+      tag: v3.6.12-d2iq.0
 
     #  imagePullPolicy: Always
     priorityClassName: "dkp-critical-priority"
