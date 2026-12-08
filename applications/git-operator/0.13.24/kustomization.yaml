@@ -38,3 +38,6 @@ patches:
 images:
   - name: docker.io/mesosphere/kubectl
     newTag: v1.35.2-alpine
+  - name: docker.io/mesosphere/gitwebserver
+    newName: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/mesosphere/gitwebserver
+    newTag: v0.13.24-d2iq.0

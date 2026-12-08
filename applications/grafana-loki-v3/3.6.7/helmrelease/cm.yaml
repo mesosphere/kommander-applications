@@ -244,7 +244,9 @@ data:
       replicas: 1
       priorityClassName: "dkp-critical-priority"
       image:
-        tag: 1.29.5-alpine
+        registry: ghcr.io
+        repository: nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged
+        tag: 1.29.5-alpine-d2iq.0
       nginxConfig:
         # Set max body size for log payloads (default 4M is too small)
         clientMaxBodySize: 10M
