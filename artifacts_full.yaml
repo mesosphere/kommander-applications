@@ -320,9 +320,9 @@ applications:
       - ghcr.io/fluxcd/helm-controller:v1.5.4
       - ghcr.io/fluxcd/image-automation-controller:v1.1.1
       - ghcr.io/fluxcd/image-reflector-controller:v1.1.1
-      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluxcd/kustomize-controller:v1.8.3-ntnx.0
       - ghcr.io/fluxcd/notification-controller:v1.8.3
       - ghcr.io/fluxcd/source-controller:v1.8.2
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluxcd/kustomize-controller:v1.8.3-ntnx.0
   - name: kommander-ui
     version: 17.234.46
     images:
