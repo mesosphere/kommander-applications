@@ -45,3 +45,6 @@ patches:
 images:
   - name: docker.io/mesosphere/kubectl
     newTag: v1.35.2-alpine
+  - name: docker.io/nginxinc/nginx-unprivileged
+    newName: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged
+    newTag: 1.29.5-alpine-ntnx.0
