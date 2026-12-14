@@ -916,7 +916,6 @@ kind: StatefulSet
 metadata:
   annotations:
     secret.reloader.stakater.com/reload: git-operator-git-webserver-tls
-    kustomize.toolkit.fluxcd.io/force: enabled
   name: git-operator-git
   namespace: ${NAMESPACE:=git-operator-system}
 spec:
