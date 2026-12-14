@@ -35,6 +35,13 @@ patches:
   target:
     kind: Deployment
     name: git-operator-controller-manager
+- patch: |-
+    - op: add
+      path: /metadata/annotations/kustomize.toolkit.fluxcd.io~1force
+      value: enabled
+  target:
+    kind: StatefulSet
+    name: git-operator-git
 images:
   - name: docker.io/mesosphere/kubectl
     newTag: v1.35.2-alpine
