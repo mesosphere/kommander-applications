@@ -156,7 +156,7 @@ applications:
       - docker.io/mesosphere/git-operator:v0.13.27
       - docker.io/mesosphere/gitwebserver:v0.13.27
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
-      - docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine-ntnx.0
       - quay.io/brancz/kube-rbac-proxy:v0.21.1
   - name: grafana-logging
     version: 11.3.3
@@ -170,14 +170,14 @@ applications:
       - oci://ghcr.io/grafana/helm-charts/loki-distributed:0.80.6
       - docker.io/grafana/loki:2.9.13
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
-      - docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine-ntnx.0
   - name: grafana-loki-v3
     version: 3.6.7
     images:
       - oci://ghcr.io/mesosphere/charts/loki:6.55.0
       - docker.io/grafana/loki:3.6.7
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
-      - docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine-ntnx.0
   - name: harbor
     version: 1.18.3
     images:
@@ -320,7 +320,7 @@ applications:
       - ghcr.io/fluxcd/helm-controller:v1.5.4
       - ghcr.io/fluxcd/image-automation-controller:v1.1.1
       - ghcr.io/fluxcd/image-reflector-controller:v1.1.1
-      - ghcr.io/fluxcd/kustomize-controller:v1.8.3
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluxcd/kustomize-controller:v1.8.3-ntnx.0
       - ghcr.io/fluxcd/notification-controller:v1.8.3
       - ghcr.io/fluxcd/source-controller:v1.8.2
   - name: kommander-ui
@@ -482,7 +482,7 @@ applications:
       - oci://ghcr.io/grafana/helm-charts/loki-distributed:0.80.6
       - oci://ghcr.io/mesosphere/charts/object-bucket-claim:0.1.11
       - docker.io/grafana/loki:2.9.13
-      - docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine-ntnx.0
   - name: project-grafana-loki-v3
     version: 3.6.7
     images:
@@ -490,7 +490,7 @@ applications:
       - oci://ghcr.io/mesosphere/charts/object-bucket-claim:0.1.11
       - docker.io/grafana/loki:3.6.7
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
-      - docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/nginxinc/nginx-unprivileged:1.29.5-alpine-ntnx.0
   - name: prometheus-adapter
     version: 5.3.0
     images:
@@ -531,7 +531,7 @@ applications:
     images:
       - oci://ghcr.io/traefik/helm/traefik-crds:1.11.1
       - oci://ghcr.io/traefik/helm/traefik:39.0.7
-      - docker.io/library/traefik:v3.6.12
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/library/traefik:v3.6.12-ntnx.0
   - name: traefik-forward-auth
     version: 0.3.18
     images:
