@@ -415,7 +415,7 @@ data:
                 annotations:
                   summary: "Certificate renewed successfully"
                   description: "Certificate has been renewed successfully"
-      nutanix-k8s-ha-alerts:
+      nutanix-csi-alerts:
         groups:
           - name: NutanixK8sHAAlerts
             rules:
@@ -429,7 +429,7 @@ data:
                   severity: warning
                 annotations:
                   summary: "Nutanix: Kubernetes cluster is not fault tolerant"
-                  description: 'Affected VGs (reason): {{ range $i, $v := (query "max by (vg_name, reason) (nutanix_csi_multipath_degraded == 1)" | sortByLabel "vg_name") }}{{ if $i }}, {{ end }}{{ $v.Labels.vg_name }} ({{ $v.Labels.reason }}){{ end }}'
+                  description: 'Affected VGs (reason, up to 10): {{ range $i, $v := (query "max by (vg_name, reason) (nutanix_csi_multipath_degraded == 1)" | sortByLabel "vg_name") }}{{ if lt $i 10 }}{{ if $i }}, {{ end }}{{ $v.Labels.vg_name }} ({{ $v.Labels.reason }}){{ end }}{{ end }}{{ if gt $value 10.0 }}; and more ({{ printf "%.0f" $value }} total){{ end }}'
     alertmanager:
       enabled: true
       config:
