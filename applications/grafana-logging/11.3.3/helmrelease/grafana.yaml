@@ -52,7 +52,7 @@ data:
   dashboardLink: "/dkp/logging/grafana"
   docsLink: "https://grafana.com/docs/"
   # Check https://artifacthub.io/packages/helm/grafana/grafana/8.15.0 for app version
-  version: "11.6.1"
+  version: "12.4.10"
 ---
 apiVersion: rbac.authorization.k8s.io/v1
 kind: ClusterRole

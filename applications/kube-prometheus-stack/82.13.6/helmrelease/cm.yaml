@@ -494,7 +494,7 @@ data:
       image:
         registry: docker.io
         repository: grafana/grafana
-        tag: "12.4.1"  # Specify your desired version here
+        tag: "12.4.10"  # Specify your desired version here
       serviceMonitor:
         labels:
           prometheus.kommander.d2iq.io/select: "true"

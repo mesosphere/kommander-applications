@@ -28,7 +28,7 @@ data:
         priorityClassName: system-cluster-critical
         image:
           repository: curlimages/curl
-          tag: 8.19.0
+          tag: 8.24.0
     controllerManager:
       tlsMinVersion: 1.2
     upgradeCRDs:

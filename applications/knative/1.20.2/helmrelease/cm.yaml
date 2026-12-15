@@ -50,7 +50,7 @@ data:
           registry:
             override:
               # Pin serving images to specific tagged versions
-              envoy/envoy: docker.io/envoyproxy/envoy:v1.34-latest
+              envoy/envoy: docker.io/envoyproxy/envoy:v1.34.14
               net-contour-controller/controller: gcr.io/knative-releases/knative.dev/net-contour/cmd/controller:v1.20.4
               net-istio-controller/controller: gcr.io/knative-releases/knative.dev/net-istio/cmd/controller:v1.20.4
               net-istio-webhook/webhook: gcr.io/knative-releases/knative.dev/net-istio/cmd/webhook:v1.20.4
