@@ -8,7 +8,7 @@ ignore:
   - pullthrough.infra.nkp.sh/mesosphere/nkp-mcp:0.0.0-dev.0
 
 resources:
-  - container_image: ghcr.io/fluent/fluent-bit:5.0.2
+  - container_image: ghcr.io/fluent/fluent-bit:5.1.2
     sources:
       - license_path: LICENSE
         ref: v${image_tag}
@@ -536,18 +536,18 @@ resources:
       - license_path: LICENSE
         ref: ${image_tag}
         url: https://github.com/fluxcd/image-reflector-controller
-  - container_image: ghcr.io/kube-logging/logging-operator/config-reloader:6.4.0
+  - container_image: ghcr.io/kube-logging/logging-operator/config-reloader:6.9.0
     sources:
       - ref: ${image_tag}
         url: https://github.com/kube-logging/logging-operator
         directory: /images/config-reloader
-  - container_image: ghcr.io/kube-logging/logging-operator:6.4.0
+  - container_image: ghcr.io/kube-logging/logging-operator:6.9.0
     sources:
       - license_path: LICENSE
         notice_path: NOTICE
         ref: ${image_tag}
         url: https://github.com/kube-logging/logging-operator
-  - container_image: ghcr.io/kube-logging/logging-operator/node-exporter:6.4.0
+  - container_image: ghcr.io/kube-logging/logging-operator/node-exporter:6.9.0
     sources:
       - license_path: LICENSE
         ref: ${image_tag}
@@ -706,7 +706,7 @@ resources:
         notice_path: NOTICE
         ref: ${image_tag}
         url: https://github.com/kubernetes-sigs/prometheus-adapter
-  - container_image: ghcr.io/kube-logging/logging-operator/fluentd:6.4.0-full
+  - container_image: ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full
     sources:
       - url: https://github.com/kube-logging/logging-operator
         ref: ${image_tag%-full}
