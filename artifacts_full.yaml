@@ -37,7 +37,7 @@ applications:
       - oci://<registry-url>/kommander-applications/kubefed:0.12.1
       - oci://<registry-url>/kommander-applications/kubernetes-dashboard:7.14.1
       - oci://<registry-url>/kommander-applications/kubetunnel:0.2.0
-      - oci://<registry-url>/kommander-applications/logging-operator:6.4.0
+      - oci://<registry-url>/kommander-applications/logging-operator:6.9.0
       - oci://<registry-url>/kommander-applications/nkp-insights-management:1.8.4
       - oci://<registry-url>/kommander-applications/nkp-insights:1.8.4
       - oci://<registry-url>/kommander-applications/nkp-mcp-server:0.1.2
@@ -137,7 +137,7 @@ applications:
     version: 0.57.2
     images:
       - oci://ghcr.io/mesosphere/charts/fluent-bit:0.57.2
-      - ghcr.io/fluent/fluent-bit:5.0.2
+      - ghcr.io/fluent/fluent-bit:5.1.2
   - name: gatekeeper
     version: 3.22.0
     images:
@@ -377,15 +377,15 @@ applications:
       - docker.io/mesosphere/kubetunnel-reverse-proxy:v0.2.0
       - docker.io/mesosphere/kubetunnel-webhook:v0.2.0
   - name: logging-operator
-    version: 6.4.0
+    version: 6.9.0
     images:
-      - oci://ghcr.io/kube-logging/helm-charts/logging-operator:6.4.0
+      - oci://ghcr.io/kube-logging/helm-charts/logging-operator:6.9.0
       - oci://ghcr.io/mesosphere/charts/logging-operator-logging:4.2.2
-      - ghcr.io/fluent/fluent-bit:5.0.2
-      - ghcr.io/kube-logging/logging-operator/config-reloader:6.4.0
-      - ghcr.io/kube-logging/logging-operator/fluentd:6.4.0-full
-      - ghcr.io/kube-logging/logging-operator/node-exporter:6.4.0
-      - ghcr.io/kube-logging/logging-operator:6.4.0
+      - ghcr.io/fluent/fluent-bit:5.1.2
+      - ghcr.io/kube-logging/logging-operator/config-reloader:6.9.0
+      - ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full
+      - ghcr.io/kube-logging/logging-operator/node-exporter:6.9.0
+      - ghcr.io/kube-logging/logging-operator:6.9.0
   - name: nkp-insights
     version: 1.8.4
     images:

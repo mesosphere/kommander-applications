@@ -40,7 +40,7 @@ data:
       image:
         # The image should be updated when logging-operator is upgraded.
         repository: ghcr.io/kube-logging/logging-operator/fluentd
-        tag: 6.4.0-full
+        tag: 6.9.0-full
       resources:
         limits:
           memory: 1Gi
@@ -86,9 +86,9 @@ data:
       image:
         # Explicitly specify the version here. This should be updated when logging-operator is upgraded.
         # Also, update the image in fluent-bit configuration if the image is upgraded here.
-        # using tag 4.1.1 as it contains fix for few CVEs i.e CVE-2025-12969, CVE-2025-12977
+        # Synced with logging-operator 6.9.0 default fluent-bit version.
         repository: ghcr.io/fluent/fluent-bit
-        tag: 5.0.2
+        tag: 5.1.2
       podPriorityClassName: dkp-critical-priority
       resources:
         limits:
