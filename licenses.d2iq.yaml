@@ -94,6 +94,46 @@ resources:
       - license_path: LICENSE
         ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
+  - container_image: docker.io/istio/install-cni:1.23.6-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
+  - container_image: docker.io/istio/install-cni:1.29.0-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
+  - container_image: docker.io/istio/operator:1.23.6-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
+  - container_image: docker.io/istio/pilot:1.23.6-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
+  - container_image: docker.io/istio/pilot:1.29.0-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
+  - container_image: docker.io/istio/proxyv2:1.23.6-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/proxy
+  - container_image: docker.io/istio/proxyv2:1.29.0-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/proxy
+  - container_image: docker.io/istio/ztunnel:1.29.0-ntnx.0
+    sources:
+      - license_path: LICENSE
+        ref: ${image_tag%-ntnx.0}
+        url: https://github.com/istio/istio
   - container_image: docker.io/jaegertracing/all-in-one:1.76.0
     sources:
       - license_path: LICENSE
