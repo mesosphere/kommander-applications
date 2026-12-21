@@ -10,8 +10,8 @@ data:
     # Synced with logging-operator 6.9.0 default fluent-bit version.
     image:
       # Pull from docker hub rather than cr.fluentbit.io to avoid rate limiting.
-      repository: ghcr.io/fluent/fluent-bit
-      tag: 5.1.2
+      repository: ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluent/fluent-bit
+      tag: 5.1.2-ntnx.0
 
     priorityClassName: "dkp-critical-priority"
     resources:

@@ -142,4 +142,4 @@ data:
               log-sink: gcr.io/knative-releases/log-sink:v1.20.0
               timer-source: gcr.io/knative-releases/timer-source:v1.20.0
             eventing-transformations-images:
-              transform-jsonata: gcr.io/knative-releases/transform-jsonata:v1.20.0
+              transform-jsonata: ghcr.io/nutanix-cloud-native/dkp-container-images/gcr.io/knative-releases/transform-jsonata:v1.20.0-ntnx.1

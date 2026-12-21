@@ -8,21 +8,21 @@ ignore:
   - pullthrough.infra.nkp.sh/mesosphere/nkp-mcp:0.0.0-dev.0
 
 resources:
-  - container_image: ghcr.io/fluent/fluent-bit:5.1.2
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluent/fluent-bit:5.1.2-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: v${image_tag}
+        ref: v${image_tag%-ntnx.0}
         url: https://github.com/fluent/fluent-bit
   - container_image: docker.io/aquasec/kube-bench:v0.14.0
     sources:
       - url: https://github.com/aquasecurity/kube-bench
         ref: ${image_tag}
         license_path: LICENSE
-  - container_image: docker.io/grafana/grafana:12.4.10
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana:12.4.10-ntnx.0
     sources:
       - license_path: LICENSE
         notice_path: NOTICE.md
-        ref: v${image_tag}
+        ref: v${image_tag%-ntnx.0}
         url: https://github.com/grafana/grafana
   - container_image: docker.io/grafana/loki:2.9.13
     sources:
@@ -34,40 +34,40 @@ resources:
       - license_path: LICENSE
         ref: v${image_tag}
         url: https://github.com/grafana/loki
-  - container_image: docker.io/istio/install-cni:1.23.6
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.23.6-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-  - container_image: docker.io/istio/install-cni:1.29.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-  - container_image: docker.io/istio/operator:1.23.6
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/operator:1.23.6-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-  - container_image: docker.io/istio/pilot:1.23.6
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.23.6-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-  - container_image: docker.io/istio/pilot:1.29.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-  - container_image: docker.io/istio/proxyv2:1.23.6
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.23.6-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/proxy
-  - container_image: docker.io/istio/proxyv2:1.29.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/proxy
   - container_image: docker.io/istio/ztunnel:1.29.0-distroless
     sources:
@@ -89,10 +89,10 @@ resources:
       - license_path: LICENSE
         ref: ${image_tag%-distroless}
         url: https://github.com/istio/proxy
-  - container_image: docker.io/istio/ztunnel:1.29.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/ztunnel:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: ${image_tag%-distroless}
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
   - container_image: docker.io/jaegertracing/all-in-one:1.76.0
     sources:
@@ -130,10 +130,10 @@ resources:
       - license_path: LICENSE
         ref: metrics-scraper/v${image_tag}
         url: https://github.com/kubernetes/dashboard
-  - container_image: docker.io/library/kong:3.9.1
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/library/kong:3.9.1-ntnx.0
     sources:
       - license_path: LICENSE
-        ref: 3.9.1
+        ref: ${image_tag%-ntnx.0}
         url: https://github.com/Kong/kong
   - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/library/traefik:v3.6.12-ntnx.0
     sources:
@@ -491,7 +491,7 @@ resources:
       - license_path: LICENSE
         ref: knative-v1.20.0
         url: https://github.com/knative/eventing
-  - container_image: gcr.io/knative-releases/transform-jsonata:v1.20.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/gcr.io/knative-releases/transform-jsonata:v1.20.0-ntnx.1
     sources:
       - license_path: LICENSE
         ref: knative-v1.20.0
@@ -706,10 +706,10 @@ resources:
         notice_path: NOTICE
         ref: ${image_tag}
         url: https://github.com/kubernetes-sigs/prometheus-adapter
-  - container_image: ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full-ntnx.0
     sources:
       - url: https://github.com/kube-logging/logging-operator
-        ref: ${image_tag%-full}
+        ref: ${image_tag%-full-ntnx.0}
         license_path: LICENSE
   - container_image: nvcr.io/nvidia/cloud-native/dcgm:4.5.2-1-ubuntu22.04
     sources:
@@ -724,10 +724,10 @@ resources:
         ref: curl-${image_tag//./_}
         license_path: COPYING
   # See: https://github.com/mesosphere/kubetunnel/blob/v0.0.31/pkg/controllers/constants.go
-  - container_image: docker.io/alpine/curl:8.17.0
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/alpine/curl:8.17.0-ntnx.0
     sources:
       - url: https://github.com/curl/curl
-        ref: curl-${image_tag//./_}
+        ref: curl-8_17_0
         license_path: COPYING
   - container_image: nvcr.io/nvidia/k8s/cuda-sample:vectoradd-cuda12.5.0
     sources:

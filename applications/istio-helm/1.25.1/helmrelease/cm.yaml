@@ -8,8 +8,8 @@ data:
     # Shared global values for all Istio components
     global:
       priorityClassName: "dkp-critical-priority"
-      hub: docker.io/istio
-      tag: 1.29.0
+      hub: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio
+      tag: 1.29.0-ntnx.0
       imagePullPolicy: IfNotPresent
       istioNamespace: istio-helm-system
 
@@ -70,8 +70,8 @@ data:
     # Ztunnel component configuration
     ztunnel:
       enabled: false
-      hub: docker.io/istio
-      tag: 1.29.0
+      hub: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio
+      tag: 1.29.0-ntnx.0
       imagePullPolicy: IfNotPresent
       istioNamespace: istio-helm-system
       revision: "istio-helm"

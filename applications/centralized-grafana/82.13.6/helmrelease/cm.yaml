@@ -16,9 +16,9 @@ data:
       defaultDashboardsEnabled: true
       priorityClassName: "dkp-critical-priority"
       image:
-        registry: docker.io
-        repository: grafana/grafana
-        tag: "12.4.10"  # Specify your desired version here
+        registry: ghcr.io
+        repository: nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana
+        tag: "12.4.10-ntnx.0"  # Specify your desired version here
       serviceMonitor:
         labels:
           prometheus.kommander.d2iq.io/select: "true"

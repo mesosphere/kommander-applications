@@ -65,8 +65,8 @@ data:
       env:
         anonymous_reports: "off"
       image:
-        repository: docker.io/library/kong
-        tag: "3.9.1"   # Specify the Kong image tag here
+        repository: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/library/kong
+        tag: "3.9.1-ntnx.0"   # Specify the Kong image tag here
         pullPolicy: IfNotPresent  # Ensure the image is always pulled
       admin:
         tls:

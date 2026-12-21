@@ -76,7 +76,7 @@ applications:
     version: 82.13.6
     images:
       - oci://ghcr.io/mesosphere/charts/kube-prometheus-stack:82.13.6
-      - docker.io/grafana/grafana:12.4.10
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana:12.4.10-ntnx.0
       - docker.io/kiwigrid/k8s-sidecar:2.5.4
   - name: centralized-opencost
     version: 2.5.14
@@ -137,7 +137,7 @@ applications:
     version: 0.57.2
     images:
       - oci://ghcr.io/mesosphere/charts/fluent-bit:0.57.2
-      - ghcr.io/fluent/fluent-bit:5.1.2
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluent/fluent-bit:5.1.2-ntnx.0
   - name: gatekeeper
     version: 3.22.0
     images:
@@ -162,7 +162,7 @@ applications:
     version: 11.3.3
     images:
       - oci://ghcr.io/mesosphere/charts/grafana:11.3.3
-      - docker.io/grafana/grafana:12.4.10
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana:12.4.10-ntnx.0
       - docker.io/kiwigrid/k8s-sidecar:2.5.4
   - name: grafana-loki
     version: 0.80.6
@@ -202,10 +202,10 @@ applications:
     version: 1.23.6
     images:
       - oci://ghcr.io/mesosphere/charts/istio:1.23.3
-      - docker.io/istio/install-cni:1.23.6
-      - docker.io/istio/operator:1.23.6
-      - docker.io/istio/pilot:1.23.6
-      - docker.io/istio/proxyv2:1.23.6
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.23.6-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/operator:1.23.6-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.23.6-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.23.6-ntnx.0
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
   - name: istio-helm
     version: 1.25.1
@@ -215,13 +215,13 @@ applications:
       - oci://ghcr.io/mesosphere/charts/istio-helm-gateway:1.25.1
       - oci://ghcr.io/mesosphere/charts/istio-helm-istiod:1.25.1
       - oci://ghcr.io/mesosphere/charts/istio-helm-ztunnel:1.25.1
-      - docker.io/istio/install-cni:1.29.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.29.0-ntnx.0
       - docker.io/istio/install-cni:1.29.0-distroless
-      - docker.io/istio/pilot:1.29.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.29.0-ntnx.0
       - docker.io/istio/pilot:1.29.0-distroless
-      - docker.io/istio/proxyv2:1.29.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.29.0-ntnx.0
       - docker.io/istio/proxyv2:1.29.0-distroless
-      - docker.io/istio/ztunnel:1.29.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/ztunnel:1.29.0-ntnx.0
       - docker.io/istio/ztunnel:1.29.0-distroless
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
   - name: jaeger
@@ -288,7 +288,7 @@ applications:
       - gcr.io/knative-releases/knative.dev/serving/pkg/cleanup/cmd/cleanup:v1.20.2
       - gcr.io/knative-releases/log-sink:v1.20.0
       - gcr.io/knative-releases/timer-source:v1.20.0
-      - gcr.io/knative-releases/transform-jsonata:v1.20.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/gcr.io/knative-releases/transform-jsonata:v1.20.0-ntnx.1
   - name: kommander
     version: 0.18.1
     images:
@@ -337,7 +337,7 @@ applications:
     version: 82.13.6
     images:
       - oci://ghcr.io/mesosphere/charts/kube-prometheus-stack:82.13.6
-      - docker.io/grafana/grafana:12.4.10
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana:12.4.10-ntnx.0
       - docker.io/kiwigrid/k8s-sidecar:2.5.4
       - docker.io/library/busybox:1
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
@@ -364,12 +364,12 @@ applications:
       - docker.io/kubernetesui/dashboard-auth:1.4.0
       - docker.io/kubernetesui/dashboard-metrics-scraper:1.2.2
       - docker.io/kubernetesui/dashboard-web:1.7.0
-      - docker.io/library/kong:3.9.1
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/library/kong:3.9.1-ntnx.0
   - name: kubetunnel
     version: 0.2.0
     images:
       - oci://ghcr.io/mesosphere/charts/kubetunnel:v0.2.0
-      - docker.io/alpine/curl:8.17.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/alpine/curl:8.17.0-ntnx.0
       - docker.io/jpillora/chisel:1.11.5
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
       - docker.io/mesosphere/kubetunnel-controller:v0.2.0
@@ -381,9 +381,9 @@ applications:
     images:
       - oci://ghcr.io/kube-logging/helm-charts/logging-operator:6.9.0
       - oci://ghcr.io/mesosphere/charts/logging-operator-logging:4.2.2
-      - ghcr.io/fluent/fluent-bit:5.1.2
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/fluent/fluent-bit:5.1.2-ntnx.0
       - ghcr.io/kube-logging/logging-operator/config-reloader:6.9.0
-      - ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/kube-logging/logging-operator/fluentd:6.9.0-full-ntnx.0
       - ghcr.io/kube-logging/logging-operator/node-exporter:6.9.0
       - ghcr.io/kube-logging/logging-operator:6.9.0
   - name: nkp-insights
@@ -474,7 +474,7 @@ applications:
     version: 11.3.3
     images:
       - oci://ghcr.io/mesosphere/charts/grafana:11.3.3
-      - docker.io/grafana/grafana:12.4.10
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/grafana/grafana:12.4.10-ntnx.0
       - docker.io/kiwigrid/k8s-sidecar:2.5.4
   - name: project-grafana-loki
     version: 0.80.6
