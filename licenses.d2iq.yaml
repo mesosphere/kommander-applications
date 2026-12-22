@@ -34,8 +34,6 @@ resources:
       - license_path: LICENSE
         ref: v${image_tag}
         url: https://github.com/grafana/loki
-        ref: ${image_tag%-ntnx.0}
-        url: https://github.com/istio/istio
   - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
@@ -46,15 +44,11 @@ resources:
       - license_path: LICENSE
         ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-        ref: ${image_tag%-ntnx.0}
-        url: https://github.com/istio/istio
   - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
         ref: ${image_tag%-ntnx.0}
         url: https://github.com/istio/istio
-        ref: ${image_tag%-ntnx.0}
-        url: https://github.com/istio/proxy
   - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.29.0-ntnx.0
     sources:
       - license_path: LICENSE
@@ -80,8 +74,6 @@ resources:
       - license_path: LICENSE
         ref: ${image_tag%-distroless}
         url: https://github.com/istio/proxy
-        ref: ${image_tag%-ntnx.0}
-        url: https://github.com/istio/istio
   - container_image: docker.io/istio/install-cni:1.23.6-ntnx.0
     sources:
       - license_path: LICENSE
