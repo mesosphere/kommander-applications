@@ -29,10 +29,11 @@ data:
       ui:
         image:
           registry: ghcr.io
-          repository: nutanix-cloud-native/dkp-container-images/opencost/opencost-ui
+          # Copacetic CVE patch of :1.119.2 (nested GHCR path); brotli-libs fix for CVE-2026-111497
+          repository: nutanix-cloud-native/dkp-container-images/ghcr.io/nutanix-cloud-native/dkp-container-images/opencost/opencost-ui
           # to avoid upstream default tag that comes with a SHA
           # TODO: use 1.120+ once we know how to integrate the updated frontend build from upstream PR: https://github.com/opencost/opencost-ui/pull/215
-          tag: "1.119.2"
+          tag: "1.119.2-ntnx.0"
         uiPath: /dkp/opencost/frontend
         useIPv6: false
         enabled: true

@@ -865,10 +865,10 @@ resources:
       - url: https://github.com/opencost/opencost
         ref: v${image_tag}
         license_path: LICENSE
-  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/opencost/opencost-ui:1.119.2
+  - container_image: ghcr.io/nutanix-cloud-native/dkp-container-images/ghcr.io/nutanix-cloud-native/dkp-container-images/opencost/opencost-ui:1.119.2-ntnx.0
     sources:
       - url: https://github.com/opencost/opencost-ui
-        ref: v${image_tag}
+        ref: v${image_tag%-ntnx.0}
         license_path: LICENSE
   - container_image: nvcr.io/nvidia/mellanox/multus-cni:network-operator-v26.1.0
     sources:
