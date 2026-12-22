@@ -34,4 +34,4 @@ gcr.io/knative-releases/knative.dev/serving/cmd/webhook:v1.20.2
 gcr.io/knative-releases/knative.dev/serving/pkg/cleanup/cmd/cleanup:v1.20.2
 gcr.io/knative-releases/log-sink:v1.20.0
 gcr.io/knative-releases/timer-source:v1.20.0
-gcr.io/knative-releases/transform-jsonata:v1.20.0
+ghcr.io/nutanix-cloud-native/dkp-container-images/gcr.io/knative-releases/transform-jsonata:v1.20.0-ntnx.1
