@@ -202,12 +202,11 @@ applications:
     version: 1.23.6
     images:
       - oci://ghcr.io/mesosphere/charts/istio:1.23.3
-      - docker.io/istio/install-cni:1.23.6-ntnx.0
-      - docker.io/istio/operator:1.23.6-ntnx.0
-      - docker.io/istio/pilot:1.23.6-ntnx.0
-      - docker.io/istio/proxyv2:1.23.6-ntnx.0
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.23.6-ntnx.0
       - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/operator:1.23.6-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.23.6-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.23.6-ntnx.0
   - name: istio-helm
     version: 1.25.1
     images:
@@ -217,17 +216,14 @@ applications:
       - oci://ghcr.io/mesosphere/charts/istio-helm-istiod:1.25.1
       - oci://ghcr.io/mesosphere/charts/istio-helm-ztunnel:1.25.1
       - docker.io/istio/install-cni:1.29.0-distroless
-      - docker.io/istio/install-cni:1.29.0-ntnx.0
       - docker.io/istio/pilot:1.29.0-distroless
-      - docker.io/istio/pilot:1.29.0-ntnx.0
       - docker.io/istio/proxyv2:1.29.0-distroless
-      - docker.io/istio/proxyv2:1.29.0-ntnx.0
       - docker.io/istio/ztunnel:1.29.0-distroless
-      - docker.io/istio/ztunnel:1.29.0-ntnx.0
       - docker.io/mesosphere/kubectl:v1.35.2-alpine
       - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/install-cni:1.29.0-ntnx.0
       - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/pilot:1.29.0-ntnx.0
       - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/proxyv2:1.29.0-ntnx.0
+      - ghcr.io/nutanix-cloud-native/dkp-container-images/docker.io/istio/ztunnel:1.29.0-ntnx.0
   - name: jaeger
     version: 2.57.4
     images:
