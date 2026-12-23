@@ -1,7 +1,7 @@
-istio/install-cni:{{ .Values.global.tag }}
-istio/pilot:{{ .Values.global.tag }}
-istio/proxyv2:{{ .Values.global.tag }}
-istio/ztunnel:{{ .Values.global.tag }}
+{{ .Values.global.hub }}/install-cni:{{ .Values.global.tag }}
+{{ .Values.global.hub }}/pilot:{{ .Values.global.tag }}
+{{ .Values.global.hub }}/proxyv2:{{ .Values.global.tag }}
+{{ .Values.global.hub }}/ztunnel:{{ .Values.global.tag }}
 docker.io/istio/install-cni:1.29.0-distroless
 docker.io/istio/pilot:1.29.0-distroless
 docker.io/istio/proxyv2:1.29.0-distroless

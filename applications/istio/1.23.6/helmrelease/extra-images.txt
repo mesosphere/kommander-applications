@@ -1,4 +1,4 @@
-istio/install-cni:{{ .Values.istioOperator.tag }}
-istio/operator:{{ .Values.istioOperator.tag }}
-istio/pilot:{{ .Values.istioOperator.tag }}
-istio/proxyv2:{{ .Values.istioOperator.tag }}
+{{ .Values.istioOperator.hub }}/install-cni:{{ .Values.istioOperator.tag }}
+{{ .Values.istioOperator.hub }}/operator:{{ .Values.istioOperator.tag }}
+{{ .Values.istioOperator.hub }}/pilot:{{ .Values.istioOperator.tag }}
+{{ .Values.istioOperator.hub }}/proxyv2:{{ .Values.istioOperator.tag }}
